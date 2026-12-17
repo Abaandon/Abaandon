@@ -1,67 +1,19 @@
-### Hi there, I'm Abaandon 👋
+## Abaandon
 
-欢迎来到我的主页！仓库主要用于记录科研脚本、学习笔记。
+I'm a graduate student at Guangdong University of Technology. I study polymer dielectrics for high-frequency circuit boards.
 
----
+### From resin to film
 
-### 🎓 教育与经历 | Education & Experience
+How can we make uniform films while keeping dielectric loss low? I prepare films from different polyphenylene oxide (PPO) resin formulations and compare how evenly they form.
 
-* **2025 - 2028 (Present)**: **广东工业大学 (GDUT)** | 研究生
-    * *Supervisors*: Prof. 陈旭东 (Xudong Chen) & Prof. 马泽通 (Zetong Ma)
-* **2024 - 2025**: **华南理工大学 (SCUT)** | 科研助理 (Research Assistant)
-    * *Supervisor*: Prof. 孔宪 (Xian Kong)
-* **2020 - 2024**: **华南理工大学 (SCUT)** | 本科 (Undergraduate)
+### When does a simulation result hold up?
+
+I use **LAMMPS** to simulate polymer networks and **Python** to analyze dipole fluctuations. Right now, I'm testing whether trends in dielectric loss persist when I rerun a simulation with different initial velocities.
 
 ---
 
-### 💻 科研篇 | Research & Tech
+I studied at South China University of Technology and stayed on as a research assistant.
 
-我是 **Abaandon**，一名专注于**高分子物理**、**高分子化学**、**凝聚态物理**与**材料模拟**的科研人员。我的工作致力于通过计算手段解决高频高速材料的实际问题。
+Outside the lab, I play volleyball and make breakfast for my family.
 
-#### 🔬 科研方向 (Research Focus)
-> *Searching for order in the chaos of polymer chains.*
-
-* **核心领域**：高频高速覆铜板树脂材料、低介电常数 (Low-Dk/Df) 材料开发。
-* **关注体系**：聚苯醚 (PPO)、双马来酰亚胺 (BMI)树脂体系。
-* **研究手段**：
-    * **分子动力学模拟 (MD)**：研究自由体积、偶极矩、介电性能等微观性质。
-    * **理论计算**：密度泛函理论 (DFT) 。
-    * **机器学习**：to be continued。
-
-#### 🛠️ 技术栈 (Tech Stack)
-<p align="left">
-  <img src="https://img.shields.io/badge/LAMMPS-BLUE?style=flat-square&logoColor=white" />
-  <img src="https://img.shields.io/badge/Gaussian-0047AB?style=flat-square&logoColor=white" />
-  <img src="https://img.shields.io/badge/VMD-005F9E?style=flat-square&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-</p>
-
----
-
-### ⚡ 运动与生活 | Sports & Life
-
-* 🛶 **Kayaking (Professional)**: **区皮划艇队成员 (2013-2018)**。
-* 🏐🎾 **Ball Games**: **排球** & **网球** 爱好者。
-* 🍳 **Cooking**: 喜欢研究美食，尤其是为家人准备温暖的早餐。
-
----
-
-### 🗣️ 语言 | Languages
-
-* **Cantonese (粤语)**: Native（possibly）
-* **Mandarin (普通话)**: Native 
-* **English**: Professional Working Proficiency （with scripts）
-
----
-
-### 🧘 个人篇 | Personal & Connect
-
-* 💬 **Ask me about**: LAMMPS 脚本编写、超算任务调度、MacBook 上的科研效率工具。
-* 📫 **Email**: [jxu1219@outlook.com](mailto:jxu1219@outlook.com)
-
----
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Abaandon&show_icons=true&theme=gotham&hide_border=true" height="150" alt="stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abaandon&layout=compact&theme=gotham&hide_border=true" height="150" alt="langs" />
-</p>
+[jxu1219@outlook.com](mailto:jxu1219@outlook.com)
